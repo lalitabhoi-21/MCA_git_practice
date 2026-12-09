@@ -1,1 +1,41 @@
-Practical 2 - Git Commands Demo
+MCA GIT PRACTICAL
+
+Title: Git and GitHub Version Control Operations
+
+1. Introduction
+
+Git is a distributed version control system used to track changes in project files. GitHub is an online platform used to store and manage Git repositories.
+
+2. Objectives
+
+- To understand Git and GitHub.
+- To create and manage a Git repository.
+- To track changes in project files.
+- To perform basic Git operations.
+- To understand collaboration using Git.
+
+3. Git Commands and Their Uses
+
+1. git init – Creates a new Git repository.
+2. git status – Checks the current status of files.
+3. git add . – Adds all changes to the staging area.
+4. git commit -m "message" – Saves changes in the repository.
+5. git log --oneline – Displays commit history.
+6. git branch – Displays available branches.
+7. git checkout – Switches between branches.
+8. git merge – Combines changes from different branches.
+9. git push – Uploads local changes to GitHub.
+10. git pull – Downloads the latest changes from GitHub.
+11. git clone – Copies an existing repository to the local computer.
+
+4. Advantages of Git and GitHub
+
+- Tracks project changes.
+- Maintains version history.
+- Supports teamwork and collaboration.
+- Helps manage source code.
+- Provides online code storage.
+
+5. Conclusion
+
+Git and GitHub make software development easier by providing version control, code management, and collaboration facilities.
